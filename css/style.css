@@ -1,0 +1,80 @@
+:root {
+  --accent: #2b7cff;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background-color: whitesmoke;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  backdrop-filter: blur(6px);
+  background: white;
+  padding: 16px 40px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+.primary-nav {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.primary-nav a {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.geo {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.signin {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.get-started {
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+}
