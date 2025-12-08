@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student portfolio builder</title>
+</head>
+
+<body>
+    <div class="page">
+        <div class="brand">
+            <span>Student Portfolio Builder</span>
+        </div>
+        <div class="log-in-container">
+            <div class="main">
+                <h1 class="tittle">Log-in</h1>
+                <p class="subtitle">
+                    Don’t have an account?
+                    <a href="sign_up.html">Sign Up</a>
+                </p>
+                
+                <form id="login-form">
+                    <div class="field-group">
+                        <p class="field-label">Email</p>
+                        <input 
+                         type="email"
+                         id="login-email" 
+                         class="field-input" 
+                         placeholder="johndoe@gmail.com" 
+                         required />
+                    </div>
+                    <div class="field-group">
+                        <p class="field-label">Password</p>
+                        <input 
+                        type="password" 
+                        id="login-password" 
+                        class="field-input" 
+                        placeholder="••••••••••••" 
+                        required />
+                        <div class="error-msg" id="login-error"></div>
+                    </div>
+                    <div 
+                    style="
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        margin-top: 4px;
+                                ">
+                        <a href="forgot-password.html" class="link-muted">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="primary-btn">
+                        <span>Continue with Email</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
