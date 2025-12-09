@@ -19,29 +19,20 @@
                     Don’t have an account?
                     <a href="sign_up.html">Sign Up</a>
                 </p>
-                
+
                 <form id="login-form">
                     <div class="field-group">
                         <p class="field-label">Email</p>
-                        <input 
-                         type="email"
-                         id="login-email" 
-                         class="field-input" 
-                         placeholder="johndoe@gmail.com" 
-                         required />
+                        <input type="email" id="login-email" class="field-input" placeholder="johndoe@gmail.com"
+                            required />
                     </div>
                     <div class="field-group">
                         <p class="field-label">Password</p>
-                        <input 
-                        type="password" 
-                        id="login-password" 
-                        class="field-input" 
-                        placeholder="••••••••••••" 
-                        required />
+                        <input type="password" id="login-password" class="field-input" placeholder="••••••••••••"
+                            required />
                         <div class="error-msg" id="login-error"></div>
                     </div>
-                    <div 
-                    style="
+                    <div style="
                         display: flex;
                         justify-content: space-between;
                         align-items: center;
@@ -49,11 +40,18 @@
                                 ">
                         <a href="forgot-password.html" class="link-muted">Forgot password?</a>
                     </div>
-                    
+
                     <button type="submit" class="primary-btn">
                         <span>Continue with Email</span>
                         <span class="btn-icon">→</span>
                     </button>
+                    <div class="social-log-in">
+                        <button class="google-btn" type="button" id="google-login-btn">
+                            <span class="logo-box">
+                                <img src="img/google-logo.png" alt="Google logo" />
+                            </span>
+                            <span class="social-label">Continue with Google</span>
+                        </button>
                 </form>
             </div>
         </div>
