@@ -240,6 +240,20 @@ body {
 
 
 
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2,6,23,0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+  z-index: 1100;
+}
+.overlay.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
 
 
 
