@@ -22,6 +22,10 @@ body {
   overflow-x: hidden;
 }
 
+*{
+  font-family: "Montserrat", sans-serif;
+}
+
 .site-header {
   position: sticky;
   top: 0;
