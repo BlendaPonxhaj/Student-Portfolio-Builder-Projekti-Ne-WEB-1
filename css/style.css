@@ -477,4 +477,85 @@ body {
   .logo img{
     height: 20px;
   }
+} 
+
+
+
+
+
+.features {
+  padding: 60px 0;
+}
+
+.btn-features {
+  background: #101685;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.features-header {
+  margin-bottom: 32px; 
+}
+
+
+
+
+
+features-header .section-title {
+  color: #07132b;
+  font-size: 42px;
+  line-height: 1.02;
+  margin: 0;
+  max-width: 58%; 
+}
+
+
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feature-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  text-align: center;
+  flex: 1 1 240px;
+  max-width: 320px;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #f2f5ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.feature-icon .material-icons {
+  font-size: 22px;
+  color: #2b7cff;
+}
+
+.feature-card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.feature-card p {
+  color: #333;
+  font-size: 15px;
+  margin: 0;
 }
