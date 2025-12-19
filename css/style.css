@@ -66,16 +66,21 @@ body {
 
 .primary-nav a {
   text-decoration: none;
-  color: var(--nonactive-link);
+  color: var(--active-link);
   font-weight: 500;
+  padding: 5px 0;
+  border-bottom: 2px solid var(--header-bg);
+  transition: border-color .2s ease;
 }
 
 .site-header a:hover{
     color: var(--active-link);
+    border-color: var(--active-link);
 }
 
 .primary-nav a.active{
     color: var(--active-link);
+    border-color: var(--active-link);
 }
 
 .actions {
@@ -93,8 +98,15 @@ body {
 
 .signin {
   text-decoration: none;
-  color: var(--nonactive-link);
+  color: var(--active-link);
   font-weight: 600;
+  padding: 5px 0;
+  border-bottom: 2px solid var(--header-bg);
+  transition: border-color .2s ease;
+}
+
+.signin:hover, .signin.active {
+    border-color: var(--active-link);
 }
 
 .get-started {
