@@ -1070,3 +1070,114 @@ body {
 
 
 
+
+
+.testimonials {
+  background: linear-gradient(180deg, #f6fbfb 0%, #eef7f7 100%);
+  color: #1a1a1a;
+  padding: 72px 0;
+  position: relative;
+}
+
+.testimonials .container {
+  padding-left: 88px;
+  padding-right: 88px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.testimonials .ts-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  margin: 28px auto 68px;
+}
+
+.testimonials .section-title { 
+    color: #0b5560;
+    font-size: 42px; 
+    margin: 0; 
+    line-height: 1.02; 
+}
+
+.testimonials .section-sub  { 
+    color: rgba(3,85,96,0.85); 
+    margin: 0; 
+    font-size: 16px; 
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 42px 32px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.ts-card {
+  box-sizing: border-box;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid rgba(55,183,176,0.08);
+  box-shadow: 0 18px 28px rgba(6,18,30,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: space-between;
+  transition: transform .28s ease, box-shadow .28s ease;
+  flex: 0 1 calc(50% - 20px);
+  max-width: calc(50% - 20px);
+  text-align: center;
+  position: relative;
+}
+
+.ts-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 44px rgba(6,18,30,0.08);
+}
+
+.ts-quote {
+  margin: 0;
+  font-size: 18px;
+  color: rgba(7,54,66,0.9);
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+.ts-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+  justify-content: center;
+}
+
+.ts-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 10px 26px rgba(2,6,23,0.08);
+}
+
+.ts-person { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 2px; 
+  align-items: center; 
+}
+.ts-name { 
+  font-size: 15px; 
+}
+.ts-role { 
+  font-size: 13px; 
+  color: rgba(7,54,66,0.6); 
+}
+
+.ts-dots, .ts-btn, .ts-slider, .ts-track { 
+  display: none !important; 
+}
