@@ -1,10 +1,12 @@
 :root {
   --bg: #eaf3ff;
-  --accent: #2b7cff;
-  --hover-accent: #0f469f;
+  --accent: #727DCE;
+  --hover-accent: #434C86;
   --muted: #6b7280;
-  --white: #ffffff;
+  --active-link: #ffffff;
+  --nonactive-link: rgb(200, 200, 200);
   --sidebar-width: 320px;
+  --header-bg: #535C91;
 }
  
 *{
@@ -14,7 +16,7 @@
 }
 
 html,body{
-  height: auto;
+  min-height: 100%;
 }
 
 body {
@@ -34,7 +36,7 @@ body {
   top: 0;
   z-index: 1200;
   backdrop-filter: blur(6px);
-  background: white;
+  background: var(--header-bg);
   padding: 16px 40px;
 }
 
@@ -64,16 +66,16 @@ body {
 
 .primary-nav a {
   text-decoration: none;
-  color: #0f172a;
+  color: var(--nonactive-link);
   font-weight: 500;
 }
 
 .site-header a:hover{
-    color: var(--accent);
+    color: var(--active-link);
 }
 
 .primary-nav a.active{
-    color: var(--accent);
+    color: var(--active-link);
 }
 
 .actions {
@@ -91,13 +93,13 @@ body {
 
 .signin {
   text-decoration: none;
-  color: #1f2937;
+  color: var(--nonactive-link);
   font-weight: 600;
 }
 
 .get-started {
   background: var(--accent);
-  color: var(--white);
+  color: var(--active-link);
   border: none;
   padding: 10px 18px;
   border-radius: 999px;
@@ -128,7 +130,7 @@ body {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: var(--white);
+  background: var(--header-bg);
   border: none;
   padding: 10px;
   align-items: center;
@@ -149,7 +151,7 @@ body {
   left: 0;
   right: 0;
   height: 2px;
-  background: #0f172a;
+  background: var(--active-link);
   transform: translateY(-50%);
   transition: transform .25s ease;
 }
@@ -161,7 +163,7 @@ body {
   left: 0;
   right: 0;
   height: 2px;
-  background: #0f172a;
+  background: var(--active-link);
   transition: transform .25s ease, opacity .25s ease;
 }
 .hamburger-inner::before { top: -4px; }
@@ -180,7 +182,7 @@ body {
   height: 100vh;
   width: var(--sidebar-width);
   max-width: 92%;
-  background: var(--white);
+  background: var(--active-link);
   box-shadow: -16px 0 40px rgba(2,6,23,0.12);
   transition: right .32s ease;
   z-index: 1200;
@@ -224,7 +226,7 @@ body {
 
 .mobile-get-started {
   background: var(--accent);
-  color: var(--white);
+  color: var(--active-link);
   border: none;
   padding: 12px 18px;
   border-radius: 12px;
@@ -232,6 +234,10 @@ body {
   cursor: pointer;
   width: 100%;
   text-align: center;
+}
+
+.mobile-get-started:hover{
+    background: var(--hover-accent);
 }
 
 
