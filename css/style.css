@@ -671,9 +671,7 @@ body {
 
 
 .features {
-  --bg: #7f8cff;
-  --muted-on-bg: rgba(5,10,40,0.75);
-  background: linear-gradient(180deg, #8ca0ff 0%, #7f94ff 100%);
+  background: linear-gradient(180deg, #b3c1ff 0%, #a6b7ff 100%);
   color: #07132b;
   padding: 84px 0;
   position: relative;
@@ -760,8 +758,6 @@ body {
   text-align: center;
   gap: 12px;
   min-height: 220px;
-
-  
   flex: 1 1 240px;
   max-width: 320px;
 }
