@@ -870,7 +870,7 @@ body {
 
 .showcase {
   padding: 80px 40px;
-  background: linear-gradient(180deg, #d1e6d1 0%, #d8d4c2 100%);
+  background: linear-gradient(180deg, #fffaf5 0%, #d6d0c9 100%);
   box-sizing: border-box;
 }
 
@@ -895,14 +895,14 @@ body {
 }
 
 .showcase-text .section-title {
-  color: rgb(5, 41, 29);
+  color: #241d14;
   font-size: 42px;
   margin: 0;
   line-height: 1.02;
 }
 
 .showcase-text .section-sub {
-  color: rgba(5, 40, 14, 0.75);
+  color: #3f3a33;
   margin: 0;
   font-size: 16px;
   max-width: 420px;
