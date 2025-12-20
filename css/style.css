@@ -1181,3 +1181,48 @@ body {
 .ts-dots, .ts-btn, .ts-slider, .ts-track { 
   display: none !important; 
 }
+
+
+@media (max-width: 1100px) {
+  .testimonials { padding: 56px 0; }
+  .testimonials .section-title { font-size: 40px; }
+  .ts-card {
+    padding: 20px;
+    flex: 0 1 calc(50% - 11px);
+    max-width: calc(50% - 11px);
+  }
+  .ts-avatar { width: 56px; height: 56px; }
+  .ts-quote { font-size: 17px; }
+}
+
+@media (max-width: 900px) {
+  .testimonials .container {
+    padding-left: 48px;
+    padding-right: 48px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  .testimonials { padding: 40px 0; }
+  .testimonials .section-title { font-size: 34px; }
+  .testimonials-grid { gap: 38px; }
+  .ts-card {
+    flex: 0 1 100%;
+    max-width: 720px;
+    width: 100%;
+    padding: 20px;
+  }
+  .ts-meta {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  .ts-avatar { width: 56px; height: 56px; }
+  .ts-quote { font-size: 16px; }
+}
+
+@media (max-width: 420px) {
+  .testimonials .section-title { font-size: 24px; }
+  .ts-quote { font-size: 14px; }
+  .ts-avatar { width: 48px; height: 48px; }
+}
