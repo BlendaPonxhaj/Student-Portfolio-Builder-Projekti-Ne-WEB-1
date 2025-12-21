@@ -294,6 +294,25 @@ body {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .footer {
   --footer-bg: #07132b;                    
   --footer-text: rgba(255,255,255,0.94);
@@ -421,4 +440,23 @@ body {
   outline: 2px dashed rgba(255,255,255,0.14);
   outline-offset: 4px;
   border-radius: 6px;
+}
+
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 56px 0 24px;
+  }
+  .footer .container {
+    padding: 0 28px;
+  }
+  .footer-grid { gap: 28px; }
+  .social-links a { width: 40px; height: 40px; font-size: 14px; border-radius: 8px; }
+  .footer-col .logo { font-size: 18px; }
+  .footer-col p { max-width: 100%; }
+}
+
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+  .footer-col h4::after { width: 28px; }
 }
