@@ -82,7 +82,7 @@ body {
 }
 
 .primary-nav a.active{
-    color: var(--active-link);
+    color: var(--active-link) !important;
     border-color: var(--active-link);
 }
 
