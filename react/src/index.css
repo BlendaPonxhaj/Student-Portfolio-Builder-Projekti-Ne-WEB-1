@@ -34,6 +34,10 @@ body {
   font-family: "Montserrat", sans-serif;
 }
 
+h2{
+  font-weight: bold !important;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -71,7 +75,7 @@ body {
   text-decoration: none;
   color: var(--active-link);
   font-weight: 500;
-  padding: 5px 0;
+  padding: 5px 0 !important;
   border-bottom: 2px solid var(--header-bg);
   transition: border-color .2s ease;
 }
@@ -104,12 +108,14 @@ body {
   color: var(--active-link);
   font-weight: 600;
   padding: 5px 0;
-  border-bottom: 2px solid var(--header-bg);
+  border-radius: 0 !important;
+  border: 0 !important;
+  border-bottom: 2px solid var(--header-bg) !important;
   transition: border-color .2s ease;
 }
 
 .signin:hover, .signin.active {
-    border-color: var(--active-link);
+    border-color: var(--active-link) !important;
 }
 
 .get-started {
