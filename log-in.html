@@ -2,87 +2,108 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student portfolio builder</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <title>Student Portfolio Builder - Log In</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
-    <div class="page">
-        <div class="brand">
-            <span>Student Portfolio Builder</span>
-        </div>
-        <div class="log-in-container">
-            <div class="main">
-                <h1 class="tittle">Log-in</h1>
-                <p class="subtitle">
-                    Don’t have an account?
-                    <a href="sign_up.html">Sign Up</a>
-                </p>
 
-                <form id="login-form">
-                    <div class="field-group">
-                        <p class="field-label">Email</p>
-                        <input 
-                        type="email" 
-                        id="login-email" 
-                        class="field-input" 
-                        placeholder="johndoe@gmail.com"
-                        required />
-                    </div>
-                    <div class="field-group">
-                        <p class="field-label">Password</p>
-                        <input type="password" 
-                        id="login-password" 
-                        class="field-input" 
-                        placeholder="••••••••••••"
-                        required />
-                        <div class="error-msg" id="login-error"></div>
-                    </div>
-                    <div style="
-                        display: flex;
-                        justify-content: space-between;
-                        align-items: center;
-                        margin-top: 4px;
-                                ">
-                        <a href="forgot-password.html" class="link-muted">Forgot password?</a>
-                    </div>
-                    </form>
-            </div>
 
-            <button type="submit" class="primary-btn">
-                <span>Continue with Email</span>
-                <span class="btn-icon">→</span>
-            </button>
-            <div class="social-log-in">
-                <button class="social-btn google-btn" type="button" id="google-login-btn">
-                    <span class="logo-box">
-                        <img src="img/google-logo.png" alt="Google logo" />
-                    </span>
-                    <span class="btn-text">Continue with Google</span>
-                </button>
-                <button class="social-btn facebook-btn" type="button" id="facebook-login-btn">
-                    <span class="logo-box">
-                        <img src="img/Facebook-logo.png" alt="Facebook logo" />
-                    </span>
-                    <span class="btn-text">Continue with Facebook</span>
-                </button>
-                <button class="social-btn apple-btn" type="button" id="apple-login-btn">
-                    <span class="logo-box">
-                        <img src="img/apple-logo.png" alt="Apple logo" />
-                    </span>
-                    <span class="btn-text">Continue with Apple</span>
-                </button>
-            </div>
-            
-        </div>
-        <p class="fine-print">
+  <div class="page">
+    <!-- Logo -->
+    <div class="brand">
+      <img src="img/1000017773.png" alt="Portfoliofy-logo" class="brand-logo">
+    </div>
+
+
+    <div class="auth-container">
+      <!-- Forma e log - init  -->
+      <div class="auth-main">
+        <h1 class="auth-title">Log In</h1>
+        <p class="auth-subtitle">
+          Don’t have an account?
+          <a href="sign_up.html">Sign Up</a>
+        </p>
+
+        <form id="login-form">
+          <div class="field-group">
+            <div class="field-label">Email</div>
+            <input type="email" id="login-email" class="field-input" placeholder="johndoe@gmail.com" required />
+          </div>
+
+          <div class="field-group">
+            <div class="field-label">Password</div>
+            <input type="password" id="login-password" class="field-input" placeholder="••••••••••••" required />
+            <div class="error-msg" id="login-error"></div>
+          </div>
+
+          <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-top: 4px;
+            ">
+            <a href="forgot-password.html" class="link-muted">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="primary-btn">
+            <span>Continue with Email</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Log-in me sociale(google, facebook, apple) -->
+      <!-- google -->
+      <div class="auth-alt">
+        <button class="social-btn social-google" type="button" id="google-login-btn">
+          <span class="social-logo-box">
+            <img src="img/google-logo.png" alt="Google logo" />
+          </span>
+          <span class="social-label">Continue with Google</span>
+        </button>
+
+        <!-- Facebook -->
+        <button class="social-btn social-facebook" type="button" id="facebook-login-btn">
+          <span class="social-logo-box">
+            <img src="img/Facebook-logo.png" alt="Facebook logo" />
+          </span>
+          <span class="social-label">Continue with Facebook</span>
+        </button>
+
+        <!-- Apple -->
+        <button class="social-btn social-apple" type="button" id="apple-login-btn">
+          <span class="social-logo-box">
+            <img src="img/apple-logo.png" alt="Apple logo" />
+          </span>
+          <span class="social-label">Continue with Apple</span>
+        </button>
+
+        <!-- <p class="alt-caption">
+          Use your campus or social account to quickly enter the portfolio
+          builder.
+        </p> -->
+
+        <!-- <div class="sso-link">
+            <a href="sso.html">Continue with SSO (School Login)</a>
+        </div> -->
+
+      </div>
+    </div>
+
+    <p class="fine-print">
       This page is protected by reCAPTCHA Enterprise. Google’s
       <a href="#">Privacy Policy</a> and
       <a href="#">Terms of Service</a> apply.
     </p>
-    </div>
+  </div>
+
+  <script src="js/sign_in.js"></script>
 </body>
 
 </html>
