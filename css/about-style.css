@@ -297,3 +297,22 @@
     font-size: 36px;
   }
 }
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 36px;
+  }
+  
+  .about-page {
+    padding: 100px 0 40px;
+  }
+  
+  .values-grid,
+  .team-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .divider {
+    margin: 40px 0;
+  }
+}
