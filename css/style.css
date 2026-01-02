@@ -70,7 +70,7 @@ body, .page {
   align-items: center;
   gap: 12px;
   margin-top: -50px;
-  margin-left: 0; /* Move logo to the left */
+  margin-left: 370px; /* Move logo to the left */
   padding-left: 0; /* Ensure no padding on the left */
   margin-bottom: 30px; /* Adjust space below logo */
   position: absolute; /* Ensure the logo stays on the left */
