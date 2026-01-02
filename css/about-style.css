@@ -1,3 +1,14 @@
 .site-header .logo img {
       height: 30px;
     }
+    
+    .about-page {
+  padding: 140px 0 80px;
+  min-height: calc(100vh - 200px);
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
