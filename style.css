@@ -36,6 +36,7 @@ body {
   display: flex;
   flex-direction: column; 
   position: relative;
+  
 }
 
 @media (max-width: 768px) {
@@ -46,13 +47,48 @@ body {
     box-shadow: none;
   }
 }
+/* Reset margins and paddings for the page and body */
+body, .page {
+  margin: 0;
+  padding: 0;
+}
+
+/* Make logo bigger and move to the left */
 .brand-logo {
+  width: auto;
+  height: 190px; /* Set to your desired logo size */
+  object-fit: contain;
+  max-height: 190px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Adjust brand container to move it left */
+.brand {
+  flex-direction: column;
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 40px; 
-  margin-top: 0; 
-  padding-top: 0;
+  margin-top: -50px;
+  margin-left: 0; /* Move logo to the left */
+  padding-left: 0; /* Ensure no padding on the left */
+  margin-bottom: 30px; /* Adjust space below logo */
+  position: absolute; /* Ensure the logo stays on the left */
+  top: 0;
+}
+
+/* Ensure no extra margins/padding around the page */
+.page {
+  margin: 0;
+  padding: 40px 60px 32px;
+}
+
+/* Adjust the brand name text to align well with the logo */
+.brand-name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text-main);
 }
 
 @media (max-width: 768px) {
@@ -80,6 +116,7 @@ body {
 }
 
 .auth-main {
+  margin-top: 40px;
   padding-right: 24px;
   border-right: 1px solid #e5e7eb;
 }
