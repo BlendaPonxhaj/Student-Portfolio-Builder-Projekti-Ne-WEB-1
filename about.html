@@ -34,6 +34,19 @@
         </div>
   </header>
     <div id="overlay" class="overlay" tabindex="-1" hidden></div>
-
+ <aside id="mobile-sidebar" class="mobile-sidebar" aria-hidden="true">
+    <button id="closeBtn" class="close-btn" aria-label="Close menu">✕</button>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="designs.html">Designs</a>
+      <a class="active" href="about.html">About</a>
+      <a href="pricings.html">Pricings</a>
+      <a href="suggestions.html">Suggestions</a>
+    </nav>
+    <div class="mobile-actions">
+      <a href="sign_in.html" class="mobile-signin">Log In</a>
+      <button class="mobile-get-started" onclick="window.location.href='sign_up.html'">Get Started</button>
+    </div>
+  </aside>
 </body>
 </html>
