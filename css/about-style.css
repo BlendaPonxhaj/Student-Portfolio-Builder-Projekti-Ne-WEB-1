@@ -148,3 +148,35 @@
   line-height: 1.5;
   margin: 0;
 }
+.stats-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--accent) 0%, #434C86 100%);
+  color: white;
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.stat-card h3 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+  color: white;
+}
+
+.stat-card p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin: 0;
+}
