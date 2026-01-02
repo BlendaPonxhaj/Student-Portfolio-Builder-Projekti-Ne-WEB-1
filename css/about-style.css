@@ -49,3 +49,9 @@
   background: var(--accent);
   color: white;
 }
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(114, 125, 206, 0.2), transparent);
+  margin: 60px 0;
+}
+
