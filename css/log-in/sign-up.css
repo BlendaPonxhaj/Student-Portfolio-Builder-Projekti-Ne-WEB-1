@@ -1,0 +1,437 @@
+:root {
+  --primary: #727DCE;
+  --primary-dark: #727DCE;
+  --border-light: #e0e0e0;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --bg: #ffffff;
+  --input-bg: #ffffff;
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.08);
+  --radius-large: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+body {
+  font-family: "Wix Madefor Display", sans-serif;
+  margin: 0;
+ 
+  background-color: #f3f4f6;
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page {
+  width: 100%;
+  max-width: 1100px;
+  background: var(--bg);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-soft);
+  padding: 40px 60px 32px;
+  display: flex;
+  flex-direction: column; 
+  position: relative;
+  
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 24px 20px 28px;
+    border-radius: 0;
+    min-height: 100vh;
+    box-shadow: none;
+  }
+}
+/* Reset margins and paddings for the page and body */
+body, .page {
+  margin: 0;
+  padding: 0;
+}
+
+/* Make logo bigger and move to the left */
+.brand-logo {
+  width: auto;
+  height: 190px; /* Set to your desired logo size */
+  object-fit: contain;
+  max-height: 190px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Adjust brand container to move it left */
+.brand {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: -50px;
+  margin-left: 380px; /* Move logo to the left */
+  padding-left: 0; /* Ensure no padding on the left */
+  margin-bottom: 30px; /* Adjust space below logo */
+  position: absolute; /* Ensure the logo stays on the left */
+  top: 0;
+}
+
+/* Ensure no extra margins/padding around the page */
+.page {
+  margin: 0;
+  padding: 40px 60px 32px;
+}
+
+/* Adjust the brand name text to align well with the logo */
+.brand-name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text-main);
+}
+
+@media (max-width: 768px) {
+  .brand {
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+}
+
+.auth-container {
+  display: flex;
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .auth-container {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.auth-main,
+.auth-alt {
+  flex: 1;
+}
+
+.auth-main {
+  margin-top: 40px;
+  padding-right: 24px;
+  border-right: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .auth-main {
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 24px;
+  }
+}
+
+.auth-alt {
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .auth-alt {
+    padding-left: 0;
+  }
+}
+
+.auth-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  font-size: 15px;
+}
+
+.auth-subtitle a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-subtitle a:hover {
+  text-decoration: underline;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+.field-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.field-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: var(--input-bg);
+  font-size: 14px;
+  outline: none;
+  transition: border 0.15s ease, box-shadow 0.15s ease;
+}
+
+.field-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 179, 166, 0.15);
+}
+
+.field-input::placeholder {
+  color: #9ca3af;
+}
+
+.link-muted {
+  font-size: 13px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.link-muted:hover {
+  text-decoration: underline;
+}
+
+.primary-btn {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 11px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--primary);
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  transition: background 0.15s ease, transform 0.05s ease,
+    box-shadow 0.05s ease;
+  box-shadow: 0 9px 20px rgba(0, 179, 166, 0.25);
+}
+
+.primary-btn-link {
+  text-decoration: none;
+  display: inline-block; /* Optional: helps with proper sizing */
+  width: 100%; /* If you want it to match the button width */
+}
+.primary-btn a {
+  text-decoration: none !important;
+  color: inherit;
+}
+.primary-btn:hover {
+  background: var(--primary-dark);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 10px rgba(0, 179, 166, 0.35);
+}
+
+
+.btn-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+/* base social button layout */
+.social-btn {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  transition: transform 0.05s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.social-btn:hover {
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+/* Logo box on left side */
+.social-logo-box {
+  width: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+.social-logo-box img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Centered text */
+.social-label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+}
+
+/* GOOGLE button */
+.social-google {
+  background: #1a73e8;  /* Google blue */
+  color: #ffffff;
+  border-color: #1a73e8;
+}
+
+/* FACEBOOK button */
+.social-facebook {
+  background: #4267b2; /* Facebook blue */
+  color: #ffffff;
+  border-color: #4267b2;
+}
+
+/* APPLE button */
+.social-apple {
+  background: #ffffff;
+  color: #111827;
+  border-color: #111827;
+}
+
+.social-apple .social-logo-box {
+  background: #ffffff;
+  border-right: 1px solid #111827;
+}
+
+
+.alt-caption {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 10px;
+}
+
+.sso-link {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.sso-link a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sso-link a:hover {
+  text-decoration: underline;
+}
+
+.fine-print {
+  margin-top: 24px;
+  font-size: 11px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.fine-print a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.fine-print a:hover {
+  text-decoration: underline;
+}
+
+.error-msg {
+  font-size: 12px;
+  color: #dc2626;
+  margin-top: 4px;
+  display: none;
+}
+
+.error-visible {
+  display: block;
+}
+/* Update your brand styles to match the layout */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px; /* Space below logo before "Sign Up" */
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: conic-gradient(
+    from 180deg,
+    #00b3a6,
+    #38bdf8,
+    #22c55e,
+    #00b3a6
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.brand-name {
+  font-size: 22px; /* Slightly smaller than heading */
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text-main);
+}
+
+/* Make sure the auth-title (Sign Up) has proper spacing */
+.auth-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Adjust mobile spacing */
+@media (max-width: 768px) {
+  .brand {
+    margin-bottom: 25px;
+  }
+  
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .brand-name {
+    font-size: 20px;
+  }
+}

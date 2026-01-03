@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <link rel="shortcut icon" href="img/1000017773.png" type="image/x-icon">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="css/log-in/sign-up.css">
+</head>
+<body>
+     <div class="page">
+  <!-- Logo -->
+  <div class="brand">
+  <img src="img/1000017773.png" alt="Portfoliofy-logo" class="brand-logo">
+</div>
+
+    <div class="auth-container">
+      <!-- Forma e sign up-it -->
+      <div class="auth-main">
+        <h1 class="auth-title">Sign Up</h1>
+        <p class="auth-subtitle">
+          Already have an account?
+          <a href="log-in.html">Log In</a>
+        </p>
+
+        <form id="signup-form">
+          <div class="field-group">
+            <div class="field-label">Email</div>
+            <input type="email" id="signup-email" class="field-input" placeholder="johndoe@gmail.com" required />
+          </div>
+          <div class="field-group">
+            <div class="field-label">Choose a password</div>
+            <input type="password" id="signup-password" class="field-input" placeholder="Create a password"
+              minlength="6" required />
+          </div>
+
+          <div class="field-group">
+            <div class="field-label">Confirm password</div>
+            <input type="password" id="signup-password-confirm" class="field-input" placeholder="Repeat password"
+              minlength="6" required />
+            <div class="error-msg" id="signup-error"></div>
+          </div>
+          <button type="submit" class="primary-btn">
+            <span>Sign Up</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+
+        <p class="fine-print" style="margin-top: 16px;">
+          By signing up, you agree to our
+          <a href="#">Terms of Use</a> and acknowledge you’ve read our
+          <a href="#">Privacy Policy</a>.
+        </p>
+      </div>
+
+      <!-- Socialet (google, facebook,apple) -->
+      <div class="auth-alt">
+        <button class="social-btn social-google" type="button" id="google-signup-btn">
+          <span class="social-logo-box">
+            <img src="img/google-logo.png" alt="Google logo" />
+          </span>
+          <span class="social-label">Continue with Google</span>
+        </button>
+
+        <button class="social-btn social-facebook" type="button" id="facebook-signup-btn">
+          <span class="social-logo-box">
+            <img src="img/Facebook-logo.png" alt="Facebook logo" />
+          </span>
+          <span class="social-label">Continue with Facebook</span>
+        </button>
+
+        <button class="social-btn social-apple" type="button" id="apple-signup-btn">
+          <span class="social-logo-box">
+            <img src="img/apple-logo.png" alt="Apple logo" />
+          </span>
+          <span class="social-label">Continue with Apple</span>
+        </button>
+<p class="fine-print">
+      This page is protected by reCAPTCHA Enterprise. Google’s
+      <a href="#">Privacy Policy</a> and
+      <a href="#">Terms of Service</a> apply.
+    </p>
+  </div>
+
+  <div id="app-footer"></div>
+  <script src="javascript/sign-up.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+
+</body>
+</html>
