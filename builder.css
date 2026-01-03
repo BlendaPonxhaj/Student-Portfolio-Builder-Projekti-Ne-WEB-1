@@ -139,9 +139,10 @@ body{
 .layout{
   display:grid;
   grid-template-columns: 380px 1fr;
-  gap: 16px;
+  gap: 13px;
   padding: 16px;
   height: calc(100vh - 64px - 72px);
+  padding-bottom:60px;
 }
 
 @media (max-width: 980px){
