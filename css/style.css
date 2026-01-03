@@ -301,33 +301,7 @@ body {
 
 
 
-.rotated-label {
-  position: fixed;
-  left: 0;                   
-  top: 90%;
-  transform: rotate(-90deg);
-  transform-origin: top left;
-  background: white;
-  color: #000;
-  font-size: 18px;
-  letter-spacing: 1px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  box-shadow: 0 6px 18px rgba(2,6,23,0.08);
-  z-index: 2000;
-}
 
-@media (max-width: 1336px){
-  .rotated-label {
-    font-size: 16px;
-  }
-}
-
-@media (max-width: 800px) {
-  .rotated-label {
-    display: none;
-  }
-}
 
 
 
