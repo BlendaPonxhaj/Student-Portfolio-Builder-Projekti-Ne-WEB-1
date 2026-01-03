@@ -391,11 +391,11 @@ body {
   color: var(--footer-muted);
   text-decoration: none;
   display: inline-block;
-  transition: transform .18s ease, color .18s ease, padding-left .18s ease;
+  transition: transform .18s ease, color .18s ease;
 }
 .footer-col ul li a:hover {
   color: var(--accent);
-  padding-left: 6px;
+  transform: translateX(6px);
 }
 
 .social-links {
