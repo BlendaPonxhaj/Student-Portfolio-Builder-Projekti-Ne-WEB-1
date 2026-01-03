@@ -16,7 +16,7 @@
           <a href="index.html">Home</a>
           <a href="designss.html">Designs</a>
           <a href="about.html">About</a>
-          <a href="pricings.html">Pricings</a>
+          <a href="pricing.html">Pricings</a>
           <a href="contact_us.html">Contact Us</a>
         </nav>
 
@@ -43,7 +43,7 @@
         <a href="index.html">Home</a>
         <a href="designss.html">Designs</a>
         <a href="about.html">About</a>
-        <a href="pricings.html">Pricings</a>
+        <a href="pricing.html">Pricings</a>
         <a href="contact_us.html">Contact Us</a>
       </nav>
 
