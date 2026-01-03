@@ -1324,6 +1324,7 @@ section button:hover{
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 40px;
   margin-bottom: 36px;
+  justify-items: center;
 }
 
 .footer-col .logo {
@@ -1427,7 +1428,11 @@ section button:hover{
 }
 
 
-
+@media (max-width: 1016px) {
+  .footer-grid {
+    justify-items: normal;
+  }
+}
 
 
 @media (max-width: 900px) {
@@ -1442,6 +1447,7 @@ section button:hover{
   .footer-col .logo { font-size: 18px; }
   .footer-col p { max-width: 100%; }
 }
+
 
 @media (max-width: 560px) {
   .footer-grid { grid-template-columns: 1fr; gap: 20px; }
