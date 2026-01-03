@@ -689,7 +689,7 @@ p{
 .layout.is-controls-collapsed #toggleControlsBtn{
   position: fixed;
   left: 18px;
-  top: 110px;        
+  top: 84px;        
   z-index: 9999;
   min-width: auto;
 }
