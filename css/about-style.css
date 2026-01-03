@@ -3,6 +3,7 @@
     }
 
     .about-page {
+      background-color: #D5DEEF;
   padding: 140px 0 80px;
   min-height: calc(100vh - 200px);
 }
