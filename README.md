@@ -21,10 +21,9 @@ This project was developed as part of a university course focusing on client-sid
 
 ## Installation
 To set up the project locally:
-
 1. Clone the repository:
    ```bash
-  https://github.com/BlendaPonxhaj/Student-Portfolio-Builder-Projekti-Ne-WEB-1.git
+   git clone https://github.com/BlendaPonxhaj/Student-Portfolio-Builder-Projekti-Ne-WEB-1.git
 2. Navigate into the project directory:
   cd student-portfolio-builder
 3. Open the project in your browser (no server needed for this project):
