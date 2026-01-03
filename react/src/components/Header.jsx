@@ -49,10 +49,10 @@ const Header = () => {
           </Nav>
 
           <div className="actions">
-            <Button as="a" href="sign_in.html" variant="link" className="signin">
+            <Button as="a" href="log-in.html" variant="link" className="signin">
               Log In
             </Button>
-            <Button as="a" href="sign_up.html" className="get-started">
+            <Button as="a" href="sign-up.html" className="get-started">
               Get Started
             </Button>
             <button
@@ -109,10 +109,10 @@ const Header = () => {
           ))}
         </Nav>
         <div className="mobile-actions">
-          <Button as="a" href="sign_in.html" variant="link" className="mobile-signin">
+          <Button as="a" href="log-in.html" variant="link" className="mobile-signin">
             Log In
           </Button>
-          <Button as="a" href="sign_up.html" className="mobile-get-started" onClick={closeMenu}>
+          <Button as="a" href="sign-up.html" className="mobile-get-started" onClick={closeMenu}>
             Get Started
           </Button>
         </div>

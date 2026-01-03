@@ -3,7 +3,7 @@ export const navLinks = [
   { label: 'Designs', href: 'designs.html' },
   { label: 'About', href: 'about.html' },
   { label: 'Pricings', href: 'pricings.html' },
-  { label: 'Suggestions', href: 'suggestions.html' },
+  { label: 'Contact Us', href: 'contact_us.html' },
 ]
 
 export const heroPalette = ['#ff8a5b', '#2b7cff', '#d6ccff', '#2aa876']
