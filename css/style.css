@@ -339,6 +339,7 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 40px;
   margin-bottom: 36px;
+  justify-items: center;
 }
 
 .footer-col .logo {
@@ -397,7 +398,6 @@ body {
   padding-left: 6px;
 }
 
-/* Social icons */
 .social-links {
   display: flex;
   gap: 14px;
@@ -443,6 +443,13 @@ body {
 }
 
 
+@media (max-width: 1016px) {
+  .footer-grid {
+    justify-items: normal;
+  }
+}
+
+
 @media (max-width: 900px) {
   .footer {
     padding: 56px 0 24px;
@@ -455,6 +462,7 @@ body {
   .footer-col .logo { font-size: 18px; }
   .footer-col p { max-width: 100%; }
 }
+
 
 @media (max-width: 560px) {
   .footer-grid { grid-template-columns: 1fr; gap: 20px; }
