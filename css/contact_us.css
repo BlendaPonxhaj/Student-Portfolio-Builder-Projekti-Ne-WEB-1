@@ -4,7 +4,7 @@
   --contact-accent: #5d6df7;
   --contact-text: #0f172a;
   --contact-muted: rgba(15, 23, 42, 0.65);
-  --contact-border: rgba(93, 109, 247, 0.1);
+  --contact-border: rgba(68, 73, 108, 0.1);
   --contact-hover: #5d6df7;
   
   background: var(--contact-bg);
@@ -104,7 +104,7 @@
 .form-group textarea {
   width: 100%;
   padding: 14px 18px;
-  border: 1.5px solid var(--contact-border);
+  border: 2px solid var(--contact-border);
   border-radius: 10px;
   font-family: "Montserrat", sans-serif;
   font-size: 15px;
@@ -183,7 +183,7 @@
 
 .logo-item {
   box-shadow: none;
-  border: 1px solid var(--contact-border);
+  border: 2px solid var(--contact-border);
 }
 
 .logo-item i {
@@ -217,7 +217,7 @@
   background: var(--contact-card-bg);
   border-radius: 20px;
   padding: 32px;
-  border: 1px solid var(--contact-border);
+  border: 2px solid var(--contact-border);
   flex: 1;
   display: flex;
   flex-direction: column;
