@@ -8,7 +8,7 @@
   --contact-hover: #5d6df7;
   
   background: var(--contact-bg);
-  padding: 100px 0;
+  padding: 50px 0;
   position: relative;
   overflow: hidden;
 }
@@ -27,7 +27,7 @@
 }
 
 .contact .container {
-  max-width: 1280px;
+  /* max-width: 1280px; */
   padding: 0 48px;
   margin: 0 auto;
   position: relative;
@@ -36,7 +36,7 @@
 
 .contact-header {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 30px;
 }
 
 .contact .section-title {
@@ -56,7 +56,7 @@
 
 .contact-content {
   display: flex;
-  gap: 60px;
+  gap: 40px;
   align-items: stretch;
 }
 
