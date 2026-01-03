@@ -368,8 +368,8 @@ body {
   margin-top: 12px;
   padding: 8px 12px;
   border-radius: 999px;
-  background: #ffffff;
-  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+  /* background: #ffffff; */
+  box-shadow: 0 8px 20px rgba(103, 105, 117, 0.06);
   font-weight: 700;
 }
 
