@@ -1,1 +1,221 @@
-<h1>Pricing</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="pricing.css" />
+
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-inner">
+
+    <div class="brand">
+      <div class="logo">
+        <img src="../images/logo-portfoliofy-white.png" alt="Portfoliofy logo">
+      </div>
+    </div>
+
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../designss.html">Designs</a>
+      <a href="../about.html">About</a>
+      <a class="active" href="pricing.html">Pricing</a>
+      <a href="../contact_us.html">Contact Us</a>
+    </nav>
+
+    <div class="actions">
+      <a class="signin" href="log-in.html">Log In</a>
+      <button class="get-started" onclick="window.location.href='../sign-up.html'">Get Started</button>
+
+      <button id="hamburger" class="hamburger" aria-label="Open menu"
+        aria-controls="mobile-sidebar" aria-expanded="false">
+        <span class="hamburger-box">
+          <span class="hamburger-inner"></span>
+        </span>
+      </button>
+    </div>
+
+  </div>
+</header>
+<div id="overlay" class="overlay" tabindex="-1" hidden></div>
+
+<aside id="mobile-sidebar" class="mobile-sidebar" aria-hidden="true">
+  <button id="closeBtn" class="close-btn" aria-label="Close menu">✕</button>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../designs.html">Designs</a>
+    <a href="../about.html">About</a>
+    <a class="active" href="pricing.html">Pricing</a>
+    <a href="../contact_us.html">Contact Us</a>
+  </nav>
+
+  <div class="mobile-actions">
+    <a href="../log-in.html" class="mobile-signin">Log In</a>
+    <button class="mobile-get-started"
+      onclick="window.location.href='sign-up.html'">Get Started</button>
+  </div>
+</aside>
+
+
+<main class="pricing-main">
+
+   <section class="pricing-banner">
+  <div class="pricing-banner-inner">
+    14-day money-back guarantee
+  </div>
+</section>
+ 
+
+ <section class ="pricing-container">
+<section class="pricing-hero">
+  <h1>Find the right plan for you</h1>
+  <p>Create your portfolio for free and choose a plan when you’re ready.</p>
+
+  <button class="primary-cta">
+    Start for Free →
+  </button>
+
+</section>
+
+<section class="pricing-cards">
+
+  <article class="pricing-card">
+    <h3>Starter</h3>
+    <p class="card-sub">For beginners</p>
+    <p class="price">0€<span>/mo</span></p>
+    <ul class="pricing-features">
+  <li>1 portfolio website</li>
+  <li>3 project uploads</li>
+  <li>Basic templates</li>
+  <li>Standard customization</li>
+  <li>Community support</li>
+  <li>Public portfolio link</li>
+</ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card recommended">
+    <span class="badge">RECOMMENDED</span>
+    <h3>Student Plus</h3>
+    <p class="card-sub">For active students</p>
+    <p class="price">5€<span>/mo</span></p>
+    <ul class="pricing-features">
+       <li>Everything in Starter</li>
+       <li>Unlimited projects</li>
+       <li>Access to premium templates</li>
+       <li>Custom domain (yourname.com)</li>
+       <li>Resume builder & downloadable PDF resume</li>
+       <li>Basic analytics (visits, clicks)</li>
+       <li>Priority email support</li>
+    </ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card">
+    <h3>Professional</h3>
+    <p class="card-sub">For professionals</p>
+    <p class="price">19€<span>/mo</span></p>
+    <ul class="pricing-features">
+    <li>Everything in Student Plus</li>
+    <li>AI project description generator</li>
+    <li>AI resume + cover letter assistant</li>
+    <li>Advanced portfolio analytics</li>
+    <li>Multi-section portfolio (blog, case studies, achievements)</li>
+    <li>Video project uploads</li>
+    <li>Portfolio feedback tools (teachers/mentors can comment)</li>
+    <li>Custom branding (color palettes, fonts, logo upload)</li>
+    </ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card">
+    <h3>Team / Classroom</h3>
+    <p class="card-sub">For teachers and schools</p>
+    <p class="price">49€<span>/mo</span></p>
+    <ul class="pricing-features">
+        <li>Everything in Professional</li>
+    <li>30 student accounts</li>
+    <li>Teacher management dashboard</li>
+    <li>Class-wide portfolio templates</li>
+    <li>Assignment/project tracking</li>
+    <li>Group projects & peer review tools</li>
+    <li>Exportable student reports</li>
+    <li>Priority support</li>
+       
+</ul>
+    <button>Select Plan</button>
+  </article>
+
+</section>
+<div class="compare-wrapper">
+<button class="compare-button" id="compareToggle">Compare Plan Features</button>
+</div>
+</section>
+
+</main>
+
+  
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-col">
+        <div class="logo">Portfoliofy</div>
+        <p>Create stunning portfolios with ease. No coding required.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../designss.html">Designs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="../contact_us.html">Contact Us</a></li>
+          <li><a href="../log-in.html">Log In</a></li>
+          <li><a href="../sign-up.html">Get Started</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Portfoliofy. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="pricing.js"></script>
+</body>
+</html>
