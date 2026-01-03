@@ -32,42 +32,44 @@
   </aside>
   
   <main class="about-page" role="main">
-    <div class="about-container">
+  <div class="about-container">
+    <!-- Hero Section -->
+    <section class="about-hero">
+      <h1>About Portfoliofy</h1>
+      <p>We're on a mission to democratize portfolio creation, empowering designers, developers, and creators
+        worldwide to showcase their work beautifully and professionally.</p>
+      <button class="pricing-button" onclick="window.location.href='pricings.html'">View Pricing</button>
+    </section>
 
-      <!-- Hero Section -->
-      <section class="about-hero">
-        <h1>About Portfoliofy</h1>
-        <p>We're on a mission to democratize portfolio creation, empowering designers, developers, and creators
-          worldwide to showcase their work beautifully and professionally.</p>
-        <button class="pricing-button" onclick="window.location.href='pricings.html'">View Pricing</button>
-      </section>
+    <!-- Divider -->
+    <div class="divider"></div>
 
-      <!-- Divider -->
-      <div class="divider"></div>
-      
+    <!-- Mission & PDF Side-by-Side Section -->
+    <div class="mission-pdf-container">
       <section class="mission-values">
         <h2>Our Mission & Values</h2>
-
         <ul class="values-list">
           <li class="value-item">
             <strong>Empower Creativity</strong>
             <p>We provide intuitive tools that communicate better.</p>
           </li>
-
           <li class="value-item">
             <strong>Simplicity First</strong>
             <p>Complexity should never stand in the same degree of view.</p>
           </li>
-
           <li class="value-item">
             <strong>Community Driven</strong>
             <p>We build features based on real world culture, creative projects, and social media.</p>
           </li>
         </ul>
       </section>
-
+      
+      <section class="pdf-section">
+        <iframe src="/Data Migration Project Proposal by Slidesgo.pdf" width="100%" height="800" style="border: none;"></iframe>
+      </section>
     </div>
-  </main>
+  </div>
+</main>
   <section class="team-section">
     <div class="about-container">
       <div class="mission-values">
@@ -196,7 +198,7 @@
             </div>
           </div>
         </div>
-      </div>
+      </div>  
     </div>
   </section>
   <div id="app-footer"></div>
