@@ -42,8 +42,8 @@ This project was developed by a team of 5 members as part of a group assignment 
 5. Elira Bytyqi
 
 ## Course Information
-Course: Programim në Web nga ana e klientit
-Type: University team project
+- **Course:** Programim në Web nga ana e klientit
+- **Type:** University team project
 
 ## Acknowledgements
 Special thanks to our professors for their guidance and support throughout the development of this project
