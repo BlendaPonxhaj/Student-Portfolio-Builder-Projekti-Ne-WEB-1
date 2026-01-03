@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Student Portfolio Builder</title>
+
+<link rel="shortcut icon" href="images/tab_icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="./builder.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+
+
+  <script defer src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+  <div id="app-header" class="no-print"></div>
+
+
+  <div class="builder-actions no-print" aria-label="Builder actions">
+    <div class="actions-wrap">
+      <div class="actions-left">
+        <a href="designss.html" class="btn primary choose-template-btn">Choose template</a>
+      </div>
+
+      <div class="actions-right">
+        <div class="color-wrap">
+          <span class="select-label">Color</span>
+          <input id="accentColor" class="color-input" type="color" value="#6a5cff" aria-label="Form color" />
+        </div>
+
+        <button id="downloadPdfBtn" class="btn primary" type="button">Download PDF</button>
+        <button id="uploadPhotoBtn" class="btn" type="button">Upload photo</button>
+        <button id="clearPhotoBtn" class="btn danger" type="button">Remove photo</button>
+
+        <input id="photoInput" type="file" accept="image/*" hidden />
+      </div>
+    </div>
+  </div>
+
+  <main class="layout">
+    
+    <aside class="panel no-print" aria-label="Controls">
+      <div class="panel-head">
+        <div class="panel-title">Controls</div>
+
+        <div class="panel-badges">
+          <div id="savedBadge" class="badge">Saved ✓</div>
+          <button id="toggleControlsBtn" class="btn small" type="button">Hide controls</button>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <div class="card-title">Validation</div>
+        <p class="hint">
+          Before downloading PDF we validate Full name + Email/Phone/Website.
+          Errors appear here and are highlighted on the page.
+        </p>
+
+        <div id="validationBox" class="validation"></div>
+
+        <div class="validation-actions">
+          <button id="validateBtn" class="btn" type="button">Validate</button>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <div class="card-title">Progress</div>
+        <p class="hint">
+          Completeness score, shows how filled your portfolio is.
+        </p>
+
+        <div class="progress">
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill" style="width:0%"></div>
+          </div>
+          <div id="progressText" class="progress-text">0%</div>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <div class="card-title">Quick details</div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label>Full name *</label>
+            <input class="input" type="text" name="fullName" placeholder="e.g. Blenda Ponxhaj" />
+          </div>
+
+          <div class="field">
+            <label>Title *</label>
+            <input class="input" type="text" name="title" placeholder="e.g. CS Student" />
+          </div>
+
+          <div class="field">
+            <label>Email *</label>
+            <input class="input" type="email" name="email" placeholder="e.g. you@gmail.com" />
+          </div>
+
+          <div class="field">
+            <label>Phone *</label>
+            <input class="input" type="text" name="phone" placeholder="e.g. +383 44 123 456" />
+          </div>
+
+          <div class="field">
+            <label>Location</label>
+            <input class="input" type="text" name="location" placeholder="e.g. Prishtina" />
+          </div>
+
+          <div class="field">
+            <label>Website *</label>
+            <input class="input" type="text" name="website" placeholder="e.g. your-site.com" />
+          </div>
+
+          <div class="field col-2">
+            <label>LinkedIn</label>
+            <input class="input" type="text" name="linkedin" placeholder="linkedin.com/in/you" />
+          </div>
+
+          <div class="field col-2">
+            <label>GitHub</label>
+            <input class="input" type="text" name="github" placeholder="github.com/you" />
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <div class="card-title">Sections</div>
+        <p class="hint">Toggle visibility + reorder. Content is edited directly on the page.</p>
+        <div id="sectionsList" class="sections-list"></div>
+      </div>
+
+      
+      <div class="card">
+        <div class="card-title">Quick add</div>
+
+        <div class="row row-big">
+          <button class="btn" id="addEducationBtn" type="button">+ Education item</button>
+          <button class="btn" id="addExperienceBtn" type="button">+ Experience item</button>
+        </div>
+
+        <div class="row row-big">
+          <button class="btn" id="addProjectBtn" type="button">+ Project</button>
+          <button class="btn" id="addSkillBtn" type="button">+ Skill</button>
+        </div>
+
+        <div class="row row-big">
+          <button class="btn danger" id="resetBtn" type="button">Reset demo</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Tip</div>
+        <p class="hint">
+          Click any text on the preview to edit. Press <b>Enter</b> for new lines.
+          Use <b>Download PDF</b> to export.
+        </p>
+      </div>
+    </aside>
+
+ 
+    <section class="preview-wrap">
+      <div class="preview-scroller">
+        <article id="portfolio" class="portfolio" aria-label="Portfolio Preview">
+          <div class="portfolio-bg" id="portfolioBg" aria-hidden="true"></div>
+
+         
+          <section class="p-section" data-section="hero">
+            <div class="hero">
+              <div class="avatar no-print" id="avatarPicker" role="button" tabindex="0" aria-label="Choose profile photo">
+                <img id="profileImg" class="avatar-img" alt="Profile photo" />
+                <div class="avatar-initials" id="initials">YN</div>
+              </div>
+
+              <div class="hero-main">
+                <h1 class="editable" data-field="fullName" contenteditable="true">Your Name</h1>
+                <div class="subtitle editable" data-field="title" contenteditable="true">Student • Portfolio</div>
+
+                <div class="meta">
+                  <span class="editable" data-field="location" contenteditable="true">Prishtina</span>
+                  <span class="dot">•</span>
+                  <span class="editable" data-field="website" contenteditable="true">your-site.com</span>
+                </div>
+              </div>
+
+              <div class="hero-side">
+                <div class="contact-box">
+                  <div class="label">Contact</div>
+                  <div class="contact-grid">
+                    <div class="contact-item">
+                      <div class="k">Email</div>
+                      <div class="v editable" data-field="email2" contenteditable="true">your@email.com</div>
+                    </div>
+                    <div class="contact-item">
+                      <div class="k">Phone</div>
+                      <div class="v editable" data-field="phone" contenteditable="true">+383 ...</div>
+                    </div>
+                    <div class="contact-item">
+                      <div class="k">LinkedIn</div>
+                      <div class="v editable" data-field="linkedin" contenteditable="true">linkedin.com/in/you</div>
+                    </div>
+                    <div class="contact-item">
+                      <div class="k">GitHub</div>
+                      <div class="v editable" data-field="github" contenteditable="true">github.com/you</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="p-section" data-section="about">
+            <h2>About</h2>
+            <p class="editable" data-field="about" contenteditable="true">
+              Add a short bio about your goals, strengths, and the kind of roles you’re aiming for. Keep it specific and real.
+            </p>
+          </section>
+
+          <section class="p-section" data-section="education">
+            <h2>Education</h2>
+            <div id="educationList" class="timeline">
+              <div class="t-item">
+                <div class="t-when editable" contenteditable="true">2022 – 2025</div>
+                <div class="t-what">
+                  <div class="t-title editable" contenteditable="true">University of Example — BSc Computer Science</div>
+                  <div class="t-desc editable" contenteditable="true">Relevant: Data Structures, Databases, Web Development • GPA: 3.8/4.0</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="p-section" data-section="experience">
+            <h2>Experience</h2>
+            <div id="experienceList" class="timeline">
+              <div class="t-item">
+                <div class="t-when editable" contenteditable="true">Jun 2024 – Sep 2024</div>
+                <div class="t-what">
+                  <div class="t-title editable" contenteditable="true">Intern — Company Name</div>
+                  <div class="t-desc editable" contenteditable="true">Built features, fixed bugs, collaborated with a team, and shipped improvements.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="p-section" data-section="skills">
+            <h2>Skills</h2>
+            <div class="pill-grid" id="skillsList">
+              <span class="pill editable" contenteditable="true">HTML</span>
+              <span class="pill editable" contenteditable="true">CSS</span>
+              <span class="pill editable" contenteditable="true">JavaScript</span>
+              <span class="pill editable" contenteditable="true">Laravel</span>
+              <span class="pill editable" contenteditable="true">SQL</span>
+            </div>
+          </section>
+
+          <section class="p-section" data-section="projects">
+            <h2>Projects</h2>
+            <div id="projectsGrid" class="projects-grid">
+              <div class="project">
+                <div class="project-top">
+                  <div class="project-title editable" contenteditable="true">Student Portfolio Builder</div>
+                  <div class="project-tags editable" contenteditable="true">HTML • CSS • JS</div>
+                </div>
+                <div class="project-desc editable" contenteditable="true">
+                  A scroll-based editor that lets students create a clean portfolio and export to PDF.
+                </div>
+                <div class="project-links editable" contenteditable="true">
+                  Demo: your-site.com • Code: github.com/you/repo
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="p-section" data-section="awards">
+            <h2>Awards</h2>
+            <ul class="list">
+              <li class="editable" contenteditable="true">Dean’s List — 2024</li>
+              <li class="editable" contenteditable="true">Hackathon Finalist — 2023</li>
+            </ul>
+          </section>
+
+          <section class="p-section" data-section="interests">
+            <h2>Interests</h2>
+            <div class="pill-grid">
+              <span class="pill editable" contenteditable="true">UI Design</span>
+              <span class="pill editable" contenteditable="true">Photography</span>
+              <span class="pill editable" contenteditable="true">Fitness</span>
+              <span class="pill editable" contenteditable="true">Reading</span>
+            </div>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="./builder.js"></script>
+ 
+ <div id="app-footer"></div>
+<script src="js/components/footer.js"></script>
+  <script src="js/components/navbar.js"></script>
+</body>
+</html>
