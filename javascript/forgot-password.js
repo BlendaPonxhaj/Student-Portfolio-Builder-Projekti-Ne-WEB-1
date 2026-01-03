@@ -16,13 +16,8 @@ forgotForm.addEventListener("submit", (e) => {
   forgotError.classList.remove("error-visible");
 
   alert(
-    "If an account exists with that email, a password reset link will be sent."
+    " A password reset link was sent to the email."
   );
 });
 
-const forgotpasswordbtn = document.getElementById("forgot-password-btn"); 
-if (forgotpasswordbtn) {
-  forgotpasswordbtn.addEventListener("click", () => {
-    alert("A link was sent to your email");
-  });
-}
+
