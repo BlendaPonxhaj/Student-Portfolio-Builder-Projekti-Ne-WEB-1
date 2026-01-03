@@ -13,54 +13,35 @@ loginForm.addEventListener("submit", (e) => {
     return;
   }
 
-  // Replace this with real backend call
   loginError.textContent = "";
   loginError.classList.remove("error-visible");
-  alert("Log in submitted.");
+
+  window.location.href = "home-page.html"; 
 });
 
-
+// Google login button
 const googleLoginBtn = document.getElementById("google-login-btn");
+if (googleLoginBtn) {
+  googleLoginBtn.addEventListener("click", () => {
+    alert("Google log-in submitted");
+    window.location.href = "home-page.html"; 
+  });
+}
+
 const facebookLoginBtn = document.getElementById("facebook-login-btn");
+if (facebookLoginBtn) {
+  facebookLoginBtn.addEventListener("click", () => {
+    alert("Facebook log-in submitted");
+    window.location.href = "home-page.html"; 
+  });
+}
+
 const appleLoginBtn = document.getElementById("apple-login-btn");
-
-
-if(googleLoginBtn) {
-  googleLoginBtn.addEventListener("click", () =>  {
-    alert("Google log-in submited");
-  })
-  }
-
-if(facebookLoginBtn) {
-  facebookLoginBtn.addEventListener("click", () =>  {
-    alert("Facebook log-in submited");
-  })
-  }
-if(appleLoginBtn) {
-  appleLoginBtn.addEventListener("click", () =>  {
-    alert("Apple log-in submited");
-  })
-  }
-
-
-
-
-// if (googleLoginBtn) {
-//   googleLoginBtn.addEventListener("click", () => {
-//     openPopup("google-popup.html", "googleLogin");
-//   });
-// }
-
-// if (facebookLoginBtn) {
-//   facebookLoginBtn.addEventListener("click", () => {
-//     openPopup("facebook-popup.html", "facebookLogin");
-//   });
-// }
-
-// if (appleLoginBtn) {
-//   appleLoginBtn.addEventListener("click", () => {
-//     openPopup("apple-popup.html", "appleLogin");
-//   });
-// }
+if (appleLoginBtn) {
+  appleLoginBtn.addEventListener("click", () => {
+    alert("Apple log-in submitted");
+    window.location.href = "home-page.html"; 
+  });
+}
 
 
