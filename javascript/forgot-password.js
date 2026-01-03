@@ -12,9 +12,6 @@ forgotForm.addEventListener("submit", (e) => {
     return;
   }
 
-  // Here you would call your backend endpoint, e.g.:
-  // fetch('/api/auth/forgot-password', { method: 'POST', body: JSON.stringify({ email }) })
-
   forgotError.textContent = "";
   forgotError.classList.remove("error-visible");
 
@@ -22,3 +19,10 @@ forgotForm.addEventListener("submit", (e) => {
     "If an account exists with that email, a password reset link will be sent."
   );
 });
+
+const forgotpasswordbtn = document.getElementById("forgot-password-btn"); 
+if (forgotpasswordbtn) {
+  forgotpasswordbtn.addEventListener("click", () => {
+    alert("A link was sent to your email");
+  });
+}
