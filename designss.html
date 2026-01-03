@@ -4,8 +4,16 @@
   <meta charset="UTF-8" />
   <title>Choose a Design · Student Portfolio Builder</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="shortcut icon" href="images/tab_icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <link rel="stylesheet" href="css/designss.css" />
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
 
 </head>
 <body>
@@ -13,11 +21,6 @@
 
   <section class="hero">
     <div class="container hero_inner">
-      <nav class="breadcrumb">
-        <a href="index.html">Home</a>
-        <span>›</span>
-        <span>Designs</span>
-      </nav>
 
       <div class="hero_grid">
         <div class="hero_content">
@@ -28,7 +31,7 @@
 
           <div class="hero_actions">
             <a class="btn btn-primary" href="#design-grid">Browse templates</a>
-            <a class="btn btn-ghost" href="index.html#builder">Go to Builder</a>
+            <a class="btn btn-ghost" href="builder.html">Go to Builder</a>
           </div>
         </div>
 
@@ -48,7 +51,7 @@
   </section>
 
 
-  <main class="designs-page">
+  <div class="designs-page">
     <div class="container">
       <h2 class="page-title">Templates</h2>
 
@@ -132,11 +135,11 @@
           </div>
         </a>
 
-        <a href="#" class="design-card" data-design="design-math" data-preview="images/math.jpeg">
-          <img src="images/math.jpeg" alt="Math design" />
+        <a href="#" class="design-card" data-design="design-math" data-preview="images/foto.jpg">
+          <img src="images/foto.jpg" alt="Math design" />
           <div class="design-info">
-            <h3>Math Design</h3>
-            <p>A simple template for math lovers.</p>
+            <h3>Blue and White</h3>
+            <p>A simple blue and white template.</p>
           </div>
           <div class="design-overlay">
             <button class="design-use-btn" type="button">Use this template</button>
@@ -233,8 +236,8 @@
 
       </section>
     </div>
-
-    <footer>
+  </div>
+   
 
    <section class="steps">
       <div class="container">
@@ -257,35 +260,46 @@
         </div>
       </div>
     </section>
-</footer> 
+
   
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+  $(function () {
+    const $cards = $(".design-card");
+    const $heroImg = $("#heroPreview");
 
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const cards = document.querySelectorAll(".design-card");
-      const heroImg = document.getElementById("heroPreview");
+    const LS_SELECTED_DESIGN_PREVIEW = "selectedDesignPreview";
+    const LS_SELECTED_DESIGN_KEY = "selectedDesign";
 
-      cards.forEach((card) => {
-        card.addEventListener("mouseenter", () => {
-          const preview = card.dataset.preview;
-          if (preview) heroImg.src = preview;
-        });
-
-        const btn = card.querySelector(".design-use-btn");
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-
-          const designKey = card.dataset.design;
-          const confirmed = confirm(`Use the "${designKey}" template?`);
-          if (!confirmed) return;
-
-          localStorage.setItem("selectedDesign", designKey);
-          window.location.href = "index.html#builder";
-        });
-      });
+   
+    $cards.on("mouseenter", function () {
+      const preview = $(this).data("preview");
+      if (preview) $heroImg.attr("src", preview);
     });
-  </script>
+
+    
+    $cards.find(".design-use-btn").on("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+
+      const $card = $(this).closest(".design-card");
+      const designKey = $card.data("design");
+      const preview = $card.data("preview");
+
+      const confirmed = confirm(`Use the "${designKey}" template?`);
+      if (!confirmed) return;
+
+      localStorage.setItem(LS_SELECTED_DESIGN_PREVIEW, preview);
+      localStorage.setItem(LS_SELECTED_DESIGN_KEY, designKey);
+
+      window.location.href = "builder.html";
+    });
+  });
+</script>
+
+  
+<div id="app-footer"></div>
 <script src="js/components/navbar.js"></script>
+<script src="js/components/footer.js"></script>
 </body>
 </html>

@@ -3,20 +3,25 @@
   --accent: #727DCE;
   --hover-accent: #434C86;
   --muted: #6b7280;
+
+  --card-shadow: 0 16px 30px rgba(2, 6, 23, 0.06);
+  --radius-lg: 18px;
+  --radius-pill: 28px;
+
   --active-link: #ffffff;
   --nonactive-link: rgb(200, 200, 200);
   --sidebar-width: 320px;
   --header-bg: #535C91;
 }
- 
-*{
+
+* {
   box-sizing: border-box;
   font-family: "Montserrat", sans-serif;
-
 }
 
-html,body{
+html, body {
   min-height: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -27,15 +32,14 @@ body {
   overflow-x: hidden;
 }
 
-*{
-  font-family: "Montserrat", sans-serif;
-}
-
-.site-header {
+#app-header{
   position: sticky;
   top: 0;
   z-index: 1200;
   backdrop-filter: blur(6px);
+}
+
+.site-header {
   background: var(--header-bg);
   padding: 16px 40px;
 }
@@ -73,14 +77,14 @@ body {
   transition: border-color .2s ease;
 }
 
-.site-header a:hover{
-    color: var(--active-link);
-    border-color: var(--active-link);
+.site-header a:hover {
+  color: var(--active-link);
+  border-color: var(--active-link);
 }
 
-.primary-nav a.active{
-    color: var(--active-link);
-    border-color: var(--active-link);
+.primary-nav a.active {
+  color: var(--active-link);
+  border-color: var(--active-link);
 }
 
 .actions {
@@ -105,8 +109,9 @@ body {
   transition: border-color .2s ease;
 }
 
-.signin:hover, .signin.active {
-    border-color: var(--active-link);
+.signin:hover,
+.signin.active {
+  border-color: var(--active-link);
 }
 
 .get-started {
@@ -119,23 +124,9 @@ body {
   font-weight: 700;
 }
 
-.get-started:hover{
-    background: var(--hover-accent);
+.get-started:hover {
+  background: var(--hover-accent);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .hamburger {
   display: none;
@@ -178,14 +169,13 @@ body {
   background: var(--active-link);
   transition: transform .25s ease, opacity .25s ease;
 }
+
 .hamburger-inner::before { top: -4px; }
 .hamburger-inner::after { bottom: -4px; }
+
 .hamburger.open .hamburger-inner { background: transparent; }
 .hamburger.open .hamburger-inner::before { transform: translateY(4px) rotate(45deg); }
 .hamburger.open .hamburger-inner::after { transform: translateY(-4px) rotate(-45deg); }
-
-
-
 
 .mobile-sidebar {
   position: fixed;
@@ -195,7 +185,7 @@ body {
   width: var(--sidebar-width);
   max-width: 92%;
   background: var(--active-link);
-  box-shadow: -16px 0 40px rgba(2,6,23,0.12);
+  box-shadow: -16px 0 40px rgba(2, 6, 23, 0.12);
   transition: right .32s ease;
   z-index: 1200;
   padding: 22px;
@@ -205,9 +195,22 @@ body {
 }
 
 .mobile-sidebar.open { right: 0; }
-.close-btn { margin-left: auto; border: none; background: transparent; font-size: 20px; cursor: pointer; }
 
-.mobile-nav { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
+.close-btn {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+}
+
 .mobile-nav a {
   text-decoration: none;
   color: #0f172a;
@@ -217,7 +220,7 @@ body {
   font-size: 18px;
 }
 
-.mobile-nav a:hover { background: rgba(43,124,255,0.03); }
+.mobile-nav a:hover { background: rgba(43, 124, 255, 0.03); }
 
 .mobile-actions {
   margin-top: auto;
@@ -248,37 +251,28 @@ body {
   text-align: center;
 }
 
-.mobile-get-started:hover{
-    background: var(--hover-accent);
-}
-
-
-
+.mobile-get-started:hover { background: var(--hover-accent); }
 
 .overlay {
   position: fixed;
   inset: 0;
-  background: rgba(2,6,23,0.45);
+  background: rgba(2, 6, 23, 0.45);
   opacity: 0;
   pointer-events: none;
   transition: opacity .25s ease;
   z-index: 1100;
 }
+
 .overlay.show {
   opacity: 1;
   pointer-events: auto;
 }
 
-
-
-
-@media (max-width: 1100px) {  
+@media (max-width: 1100px) {
   .primary-nav { display: none; }
   .hamburger { display: inline-flex; }
 }
 
-@media(max-width: 600px){
-    .site-header {
-        padding: 16px 20px;
-    }
+@media (max-width: 600px) {
+  .site-header { padding: 16px 20px; }
 }

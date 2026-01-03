@@ -16,13 +16,13 @@
           <a href="index.html">Home</a>
           <a href="designss.html">Designs</a>
           <a href="about.html">About</a>
-          <a href="pricings.html">Pricings</a>
-          <a href="suggestions.html">Suggestions</a>
+          <a href="pricing.html">Pricings</a>
+          <a href="contact_us.html">Contact Us</a>
         </nav>
 
         <div class="actions">
-          <a class="signin" href="sign_in.html">Log In</a>
-          <button class="get-started" onclick="window.location.href='sign_up.html'">Get Started</button>
+          <a class="signin" href="log-in.html">Log In</a>
+          <button class="get-started" onclick="window.location.href='sign-up.html'">Get Started</button>
 
           <button id="hamburger" class="hamburger" aria-label="Open menu" aria-controls="mobile-sidebar" aria-expanded="false">
             <span class="hamburger-box">
@@ -43,13 +43,13 @@
         <a href="index.html">Home</a>
         <a href="designss.html">Designs</a>
         <a href="about.html">About</a>
-        <a href="pricings.html">Pricings</a>
-        <a href="suggestions.html">Suggestions</a>
+        <a href="pricing.html">Pricings</a>
+        <a href="contact_us.html">Contact Us</a>
       </nav>
 
       <div class="mobile-actions">
-        <a href="sign_up.html" class="mobile-signin">Sign Up</a>
-        <button class="mobile-get-started" onclick="window.location.href='sign_up.html'">Get Started</button>
+        <a href="log-in.html" class="mobile-signin">Log In</a>
+        <button class="mobile-get-started" onclick="window.location.href='sign-up.html'">Get Started</button>
       </div>
     </aside>
   `;
