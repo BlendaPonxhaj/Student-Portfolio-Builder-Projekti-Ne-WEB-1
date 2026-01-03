@@ -44,17 +44,20 @@ function openPopup(url, name) {
 if(googleSignupBtn) {
   googleSignupBtn.addEventListener("click", () =>  {
     alert("Google log-in submited");
+    window.location.href="index.html";
   })
   }
 
 if(facebookSignupBtn) {
   facebookSignupBtn.addEventListener("click", () =>  {
     alert("Facebook log-in submited");
+    window.location.href="index.html";
   })
   }
 if(appleSignupBtn) {
   appleSignupBtn.addEventListener("click", () =>  {
     alert("Apple log-in submited");
+    window.location.href="index.html";
   })
   }
 
