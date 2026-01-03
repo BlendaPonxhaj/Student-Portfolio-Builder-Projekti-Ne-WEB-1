@@ -14,6 +14,8 @@
   box-sizing: border-box;
 }
 
+
+
 body {
   font-family: "Wix Madefor Display", sans-serif;
   margin: 0;
@@ -205,6 +207,7 @@ body, .page {
 .link-muted:hover {
   text-decoration: underline;
 }
+
 .primary-btn {
   width: 100%;
   border: none;
@@ -225,6 +228,15 @@ body, .page {
   box-shadow: 0 9px 20px rgba(0, 179, 166, 0.25);
 }
 
+.primary-btn-link {
+  text-decoration: none;
+  display: inline-block; /* Optional: helps with proper sizing */
+  width: 100%; /* If you want it to match the button width */
+}
+.primary-btn a {
+  text-decoration: none !important;
+  color: inherit;
+}
 .primary-btn:hover {
   background: var(--primary-dark);
 }
@@ -233,6 +245,7 @@ body, .page {
   transform: translateY(1px);
   box-shadow: 0 4px 10px rgba(0, 179, 166, 0.35);
 }
+
 
 .btn-icon {
   font-size: 18px;
