@@ -20,11 +20,11 @@ const Hero = () => (
 
     <div className="center-content">
       <h1 className="headline">
-        Create a website
+        Create a portfolio
         <br />
         without limits
       </h1>
-      <p className="sub">Bring your ideas to life on the leading website builder.</p>
+      <p className="sub">Bring your ideas to life on the leading portfolio builder.</p>
 
       <div className="cta">
         <Button as="a" href="designss.html" className="primary-btn">
