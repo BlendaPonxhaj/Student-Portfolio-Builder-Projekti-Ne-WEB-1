@@ -14,28 +14,28 @@ export const features = [
     icon: 'auto_awesome',
     title: 'AI',
     description:
-      'Generate site layouts and advanced components in seconds with AI - skip the blank canvas and start designing with confidence.',
+      'Generate portfolio layouts and project pages in seconds, skip the blank canvas and start showcasing your work fast.',
   },
   {
     id: 'design',
     icon: 'brush',
     title: 'Design',
     description:
-      'Craft responsive layouts and bring them to life with smooth effects, interactions and animations. Build exactly what you imagine, visually.',
+      'Craft responsive portfolio pages with smooth interactions and polished visuals. Design your portfolio exactly how you want it.',
   },
   {
     id: 'cms',
     icon: 'storage',
     title: 'CMS',
     description:
-      'Manage and update your content effortlessly with a built-in CMS. Keep your site fresh without touching code.',
+      'Organize projects, upload galleries, and update your resume or case studies without touching code, keep your portfolio current.',
   },
   {
     id: 'collaborate',
     icon: 'groups',
     title: 'Collaborate',
     description:
-      'Whether collaborating on the canvas or editing copy directly on the page, updates are seamless and handoff-free.',
+      'Share drafts with classmates, mentors, or recruiters for feedback and quick handoffs, collaborate directly on your portfolio content.',
   },
 ]
 
@@ -48,13 +48,13 @@ export const showcaseItems = [
   },
   {
     id: 'developer',
-    image: '/images/design-08.jpg',
+    image: '/images/design-02.jpg',
     title: 'Developer Portfolio',
     description: 'Showcase your coding projects and skills',
   },
   {
     id: 'minimal',
-    image: '/images/design-09.jpg',
+    image: '/images/design-03.jpg',
     title: 'Minimalist Portfolio',
     description: 'Clean and simple design for a professional look',
   },
@@ -63,34 +63,34 @@ export const showcaseItems = [
 export const testimonials = [
   {
     id: 'alex',
-    quote: '"Building my portfolio was so quick - the AI layouts saved me hours."',
+    quote: '"Built my portfolio in minutes, super easy!"',
     name: 'Alex D.',
-    role: 'Product Designer',
+    role: 'Computer Engineering Student',
     avatar: '/images/profile1.jpg',
-    alt: 'Alex, Product Designer',
+    alt: 'Alex, Computer Engineering Student',
   },
   {
     id: 'sam',
-    quote: '"Collaboration features made client handoffs a breeze. Love the CMS."',
+    quote: '"Templates are clean and professional."',
     name: 'Sam K.',
-    role: 'Freelancer',
+    role: 'Graphic Design Student',
     avatar: '/images/profile2.jpg',
-    alt: 'Sam, Freelancer',
+    alt: 'Sam, Graphic Design Student',
   },
   {
     id: 'maya',
-    quote: '"Clean templates and simple interactions - the perfect starting point."',
+    quote: '"Exporting CVs and projects was a lifesaver."',
     name: 'Maya R.',
-    role: 'Frontend Developer',
+    role: 'Electrical Engineering Student',
     avatar: '/images/profile3.jpg',
-    alt: 'Maya, Developer',
+    alt: 'Maya, Electrical Engineering Student',
   },
   {
     id: 'clara',
-    quote: '"The editor lets me iterate insanely fast - clients are happy and so am I."',
+    quote: '"Showcasing my work has never been easier."',
     name: 'Clara J.',
-    role: 'UX Researcher',
+    role: 'Photography Student',
     avatar: '/images/profile4.jpg',
-    alt: 'Jordan, UX Researcher',
+    alt: 'Jordan, Photography Student',
   },
 ]

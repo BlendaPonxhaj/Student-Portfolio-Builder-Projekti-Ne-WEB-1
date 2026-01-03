@@ -11,8 +11,8 @@ const Hero = () => (
       </div>
 
       <div className="product-card" role="group" aria-label="product preview">
-        <img src="/images/lamp.jpg" alt="Lamp product image" />
-        <div className="price">Nordar Lamp $84.00</div>
+        <img src="/images/laptop.jpg" alt="Lamp product image" />
+        <div className="price">Design. Code. Create.</div>
       </div>
 
       <div className="big-logo">FRAME</div>
@@ -27,7 +27,7 @@ const Hero = () => (
       <p className="sub">Bring your ideas to life on the leading website builder.</p>
 
       <div className="cta">
-        <Button as="a" href="designs.html" className="primary-btn">
+        <Button as="a" href="designss.html" className="primary-btn">
           Get Started
         </Button>
         <div className="micro">Start for free. No credit card required.</div>
@@ -36,7 +36,7 @@ const Hero = () => (
 
     <div className="right-stack">
       <div className="decor-square">
-        <img src="/images/image.png" alt="Decor" />
+        <img src="/images/floating_img.png" alt="Decor" />
       </div>
 
       <div className="pill">
@@ -47,7 +47,7 @@ const Hero = () => (
       </div>
 
       <div className="profile-card">
-        <img src="/images/profile.jpg" alt="Profile" />
+        <img src="/images/profile.png" alt="Profile" />
       </div>
     </div>
   </section>

@@ -1085,7 +1085,8 @@ h2{
   align-items: center;
   text-align: center;
   padding: 100px 10%;
-  gap: 30px;
+  gap: 40px;
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef1f7 100%);
 }
 
 .about .section-title {
