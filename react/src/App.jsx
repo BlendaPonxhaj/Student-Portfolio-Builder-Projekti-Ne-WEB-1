@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 import RotatedLabel from './components/RotatedLabel'
 import Showcase from './components/Showcase'
 import Testimonials from './components/Testimonials'
+import Footer from './components/Footer'
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <About />
         <Testimonials />
       </main>
+      <Footer />
     </>
   )
 }
