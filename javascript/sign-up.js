@@ -5,17 +5,8 @@ signupForm.addEventListener("submit", (e) => {
   e.preventDefault();
 
   const email = document.getElementById("signup-email").value.trim();
-  const email2 = document
-    .getElementById("signup-email-confirm")
-    .value.trim();
   const pass = document.getElementById("signup-password").value;
   const pass2 = document.getElementById("signup-password-confirm").value;
-
-  if (email !== email2) {
-    signupError.textContent = "Emails don’t match.";
-    signupError.classList.add("error-visible");
-    return;
-  }
 
   if (pass.length < 6) {
     signupError.textContent =
@@ -34,6 +25,7 @@ signupForm.addEventListener("submit", (e) => {
   signupError.textContent = "";
   signupError.classList.remove("error-visible");
   alert("Sign up submitted .");
+  window.location.href="log-in.html"
 });
 // --- Social signup demo popups ---
 
