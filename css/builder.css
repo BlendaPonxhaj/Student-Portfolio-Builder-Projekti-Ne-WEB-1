@@ -669,13 +669,36 @@ p{
 }
 
 
+
 .layout.is-controls-collapsed{
-  grid-template-columns: 1fr;
+  grid-template-columns: 64px 1fr;
 }
 
+
 .layout.is-controls-collapsed .panel{
+  display:block;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.layout.is-controls-collapsed .panel .card{
   display:none;
 }
+
+
+.layout.is-controls-collapsed #toggleControlsBtn{
+  position: fixed;
+  left: 18px;
+  top: 110px;        
+  z-index: 9999;
+  min-width: auto;
+}
+
+
+.layout.is-controls-collapsed #savedBadge{
+  display:none;
+}
+
 
 
 @media print{
