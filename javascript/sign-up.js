@@ -30,39 +30,31 @@ signupForm.addEventListener("submit", (e) => {
     return;
   }
 
-  // Replace this with real backend call
   signupError.textContent = "";
   signupError.classList.remove("error-visible");
-  alert("Sign up submitted .");
+
+  alert("Sign up successful. Redirecting to login page...");
+  window.location.href = "log-in.html"; 
 });
-// --- Social signup demo popups ---
 
 const googleSignupBtn = document.getElementById("google-signup-btn");
 const facebookSignupBtn = document.getElementById("facebook-signup-btn");
 const appleSignupBtn = document.getElementById("apple-signup-btn");
 
-function openPopup(url, name) {
-  window.open(
-    url,
-    name,
-    "width=500,height=600,left=400,top=100,resizable=yes,scrollbars=yes"
-  );
+if (googleSignupBtn) {
+  googleSignupBtn.addEventListener("click", () => {
+    alert("Google log-in submitted");
+  });
 }
 
-if(googleSignupBtn) {
-  googleSignupBtn.addEventListener("click", () =>  {
-    alert("Google log-in submited");
-  })
-  }
+if (facebookSignupBtn) {
+  facebookSignupBtn.addEventListener("click", () => {
+    alert("Facebook log-in submitted");
+  });
+}
 
-if(facebookSignupBtn) {
-  facebookSignupBtn.addEventListener("click", () =>  {
-    alert("Facebook log-in submited");
-  })
-  }
-if(appleSignupBtn) {
-  appleSignupBtn.addEventListener("click", () =>  {
-    alert("Apple log-in submited");
-  })
-  }
-
+if (appleSignupBtn) {
+  appleSignupBtn.addEventListener("click", () => {
+    alert("Apple log-in submitted");
+  });
+}

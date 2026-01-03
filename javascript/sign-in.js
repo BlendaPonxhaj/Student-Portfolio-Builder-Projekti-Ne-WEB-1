@@ -16,7 +16,7 @@ loginForm.addEventListener("submit", (e) => {
   loginError.textContent = "";
   loginError.classList.remove("error-visible");
 
-  window.location.href = "home-page.html"; 
+  window.location.href = "index.html"; 
 });
 
 // Google login button
