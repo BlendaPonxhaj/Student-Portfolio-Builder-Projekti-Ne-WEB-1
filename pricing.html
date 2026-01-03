@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing</title>
+
+<link rel="shortcut icon" href="images/tab_icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="css/pricing.css" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+  <div id="app-header"></div>
+
+<div id="overlay" class="overlay" tabindex="-1" hidden></div>
+
+
+<main class="pricing-main">
+
+   <section class="pricing-banner">
+  <div class="pricing-banner-inner">
+    14-day money-back guarantee
+  </div>
+</section>
+ 
+
+ <section class ="pricing-container">
+<section class="pricing-hero">
+  <h1>Find the right plan for you</h1>
+  <p>Create your portfolio for free and choose a plan when you’re ready.</p>
+
+  <button class="start-free-btn" onclick="window.location.href='designss.html'">
+    Start for Free →
+  </button>
+
+</section>
+
+<section class="pricing-cards">
+
+  <article class="pricing-card">
+    <h3>Starter</h3>
+    <p class="card-sub">For beginners</p>
+    <p class="price">0€<span>/mo</span></p>
+    <ul class="pricing-features">
+  <li>1 portfolio website</li>
+  <li>3 project uploads</li>
+  <li>Basic templates</li>
+  <li>Standard customization</li>
+  <li>Community support</li>
+  <li>Public portfolio link</li>
+</ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card recommended">
+    <span class="badge">RECOMMENDED</span>
+    <h3>Student Plus</h3>
+    <p class="card-sub">For active students</p>
+    <p class="price">5€<span>/mo</span></p>
+    <ul class="pricing-features">
+       <li>Everything in Starter</li>
+       <li>Unlimited projects</li>
+       <li>Access to premium templates</li>
+       <li>Custom domain (yourname.com)</li>
+       <li>Resume builder & downloadable PDF resume</li>
+       <li>Basic analytics (visits, clicks)</li>
+       <li>Priority email support</li>
+    </ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card">
+    <h3>Professional</h3>
+    <p class="card-sub">For professionals</p>
+    <p class="price">19€<span>/mo</span></p>
+    <ul class="pricing-features">
+    <li>Everything in Student Plus</li>
+    <li>AI project description generator</li>
+    <li>AI resume + cover letter assistant</li>
+    <li>Advanced portfolio analytics</li>
+    <li>Multi-section portfolio (blog, case studies, achievements)</li>
+    <li>Video project uploads</li>
+    <li>Portfolio feedback tools (teachers/mentors can comment)</li>
+    <li>Custom branding (color palettes, fonts, logo upload)</li>
+    </ul>
+    <button>Select Plan</button>
+  </article>
+
+  <article class="pricing-card">
+    <h3>Team / Classroom</h3>
+    <p class="card-sub">For teachers and schools</p>
+    <p class="price">49€<span>/mo</span></p>
+    <ul class="pricing-features">
+        <li>Everything in Professional</li>
+    <li>30 student accounts</li>
+    <li>Teacher management dashboard</li>
+    <li>Class-wide portfolio templates</li>
+    <li>Assignment/project tracking</li>
+    <li>Group projects & peer review tools</li>
+    <li>Exportable student reports</li>
+    <li>Priority support</li>
+       
+</ul>
+    <button>Select Plan</button>
+  </article>
+
+</section>
+<div class="compare-wrapper">
+<button class="compare-button" id="compareToggle">Compare Plan Features</button>
+</div>
+</section>
+<section class="table-section" id="compareTable">
+  <section class="compare-table-wrapper">
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th class="feature-col"></th>
+        <th>Starter<br><span>0€/mo</span></th>
+        <th>Student Plus<br><span>5€/mo</span></th>
+        <th>Professional<br><span>19€/mo</span></th>
+        <th>Team/Classroom<br><span>49€/mo</span></th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr class="section-row">
+        <td colspan="5">Site features</td>
+      </tr>
+
+      <tr>
+        <td class="feature">Custom domain</td>
+        <td>-</td><td>✓</td><td>✓</td><td>✓</td>
+      </tr>
+
+      <tr class="alt">
+        <td class="feature">Free domain for 1 year</td>
+        <td>-</td><td>✓</td><td>✓</td><td>✓</td>
+      </tr>
+      <tr>
+        <td class="feature">Remove branding</td>
+        <td>-</td><td>✓</td><td>✓</td><td>✓</td>
+      </tr>
+      <tr>
+        <td class="feature">Collaborators</td>
+        <td>0</td><td>1</td><td>3</td><td>30</td>
+      </tr>
+      <tr>
+        <td class="feature">Site analytics</td>
+      <td>Basic</td><td>Standard</td><td>Advanced</td><td>Advanced</td>
+    </tr>
+    <tr> <td class="feature">Storage space</td>
+      <td>2 GB</td><td>10 GB</td><td>50 GB</td> <td>100 GB shared</td>
+    </tr>
+     <tr>
+      <td class="feature">Customizable templates</td>
+      <td>Basic</td><td>Premium</td><td>Premium + Pro</td><td>Classroom templates</td>
+     </tr>
+    </tbody>
+    <tr class="section-row">
+        <td colspan="5">Support</td>
+      </tr>
+      <tr>
+        <td class="feature">Email support</td>
+        <td>Standard</td><td>Priority</td><td>Priority</td><td>Priority</td>
+      </tr>
+      <tr>
+        <td class="feature">Live chat</td>
+                <td>-</td><td>✓</td><td>✓</td><td>✓</td> 
+      </tr>
+      <tr>
+        <td class="feature">Portfolio review session</td>
+        <td>-</td><td>-</td><td>1 free</td><td>5 free</td>
+      </tr>
+  </table>
+</section>
+</section>
+<section class="steps-section">
+  <div class="steps-container">
+
+    
+    <div class="steps-left">
+      <h2>Build your portfolio <br /> in 4 simple steps</h2>
+      <button class="start-free-btn" onclick="window.location.href='designss.html'">Start for Free</button>
+    </div>
+
+  
+    <div class="steps-right">
+
+      <div class="step">
+        <span class="step-number">01</span>
+        <div class="step-content">
+          <p><strong>Log-in / Sign-up</strong> to try it for free.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">02</span>
+        <div class="step-content">
+          <p>
+            <strong>Choose a free template</strong> or use the AI website builder
+            to create a unique site that’s ready for business.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">03</span>
+        <div class="step-content">
+          <p>
+            <strong>Customize everything</strong> from the site layout to visuals
+            and content, using the drag-and-drop editor.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">04</span>
+        <div class="step-content">
+          <p>
+            <strong>Download</strong> it as a PDF to save your portfolio.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="faq-section">
+  <h2 class="faq-title">FAQ</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      <span>What is Premium plan?</span>
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Creating your own portfolio is free. With a Premium plan you can try unlimited templates, remove branding, and more.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      <span>Can I try a Premium plan for free?</span>
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Yes, you can try Premium risk-free with a 14-day money-back guarantee.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      <span>How do I get my free domain?</span>
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        After purchasing a yearly plan, you’ll receive a free domain voucher
+        valid for 1 year.
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id ="app-footer"></div>
+<script src="js/components/navbar.js"></script>
+<script src="js/components/footer.js"></script>
+<script src="pricing.js"></script>
+</body>
+</html>
